@@ -15,7 +15,7 @@
 - 📄 **Current work** — [Titan: cycle-level measurement of market-data handling and inter-core hand-off on Apple M4](https://doi.org/10.5281/zenodo.24490481) · 94 hypotheses registered with thresholds fixed before the run, 220 registered parts reported including the 69 that failed
 - 🧠 **Currently studying** — ARM weak memory consistency, store-buffer and cache-coherence behaviour, stochastic calculus, and market microstructure
 - 🤝 **Open to collaborate on** — computer architecture and performance-measurement research, reproducibility and artifact-evaluation tooling, open-source quantitative libraries, and low-latency exchange infrastructure
-- ✍️ **Writing on** — performance engineering, memory models, and the measurement errors that survive peer review
+- ✍️ **Writing on** - performance engineering, memory models, and the measurement errors that survive peer review
 - 💬 **Ask me about** — memory ordering on ARM, lock-free queues, hardware performance counters, Rust and C++ systems design, and derivative pricing
 - 📫 **Reach me** — nayanpandit993281@gmail.com · [ORCID](https://orcid.org/0009-0001-2837-2987)
 

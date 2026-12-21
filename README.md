@@ -12,7 +12,7 @@
 </div>
 
 - 🔬 **Currently building** - pre-registered performance studies on Apple silicon: cycle-level PMU instrumentation through `kperf`, lock-free SPSC hand-off, and allocation-free hot paths in Rust
-- 📄 **Current work** — [Titan: cycle-level measurement of market-data handling and inter-core hand-off on Apple M4](https://doi.org/10.5281/zenodo.24490481) · 94 hypotheses registered with thresholds fixed before the run, 220 registered parts reported including the 69 that failed
+- 📄 **Current work** —  [Titan: cycle-level measurement of market-data handling and inter-core hand-off on Apple M4](https://doi.org/10.5281/zenodo.24490481) · 94 hypotheses registered with thresholds fixed before the run, 220 registered parts reported including the 69 that failed
 - 🧠 **Currently studying** — ARM weak memory consistency, store-buffer and cache-coherence behaviour, stochastic calculus, and market microstructure
 - 🤝 **Open to collaborate on** — computer architecture and performance-measurement research, reproducibility and artifact-evaluation tooling, open-source quantitative libraries, and low-latency exchange infrastructure
 - ✍️ **Writing on** - performance engineering, memory models, and the measurement errors that survive peer review
